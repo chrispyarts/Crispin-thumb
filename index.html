@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#181421">
+<meta name="description" content="Animated what-if stories hosted by a guy who keeps making these his problem.">
+<title>Crispin Regrets This</title>
+<link rel="stylesheet" href="style.css">
+<script src="episodes.js" defer></script>
+<script src="studio.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <a class="wordmark" href="#main"><span class="face" aria-hidden="true"></span><span>Crispin<br>Regrets This</span></a>
+  <nav aria-label="Main navigation"><a href="#episodes">Episodes</a><a href="#about">Subscribe</a></nav>
+  <a class="outline" href="https://www.youtube.com/@Crispinregretsthis" target="_blank" rel="noopener">YouTube channel</a>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="kicker"><i aria-hidden="true"></i> ANIMATED WHAT-IF STORIES</p>
+        <h1 id="title">CRISPIN <em>REGRETS</em> THIS<span>.</span></h1>
+        <p class="pitch">I ask “what if?” and then make it my problem.</p>
+        <a class="primary" href="#episodes"><span aria-hidden="true">▶︎</span> Browse episodes</a>
+      </div>
+      <div class="studio">
+        <div class="orb" aria-hidden="true"></div>
+        <span class="spark spark-one" aria-hidden="true">✦</span><span class="spark spark-two" aria-hidden="true">✧</span>
+        <div class="tv">
+          <div class="screen" id="screen">
+            <img id="broadcast" src="assets/studio.webp" alt="Crispin in his white hoodie against crumpled paper">
+            <span class="station" id="station" aria-hidden="true">CH 01</span>
+            <span class="screen-noise" aria-hidden="true"></span>
+            <a id="broadcast-link" class="broadcast-link" target="_blank" rel="noopener" hidden>Watch on YouTube</a>
+          </div>
+          <div class="control">
+            <span class="vents" aria-hidden="true"></span>
+            <button type="button" id="tune" class="dial" aria-label="Change channel" title="Change channel"><span></span></button>
+            <span class="dial-label" aria-hidden="true">TUNE</span>
+          </div>
+          <span class="foot left" aria-hidden="true"></span><span class="foot right" aria-hidden="true"></span>
+        </div>
+        <p class="caption"><span aria-hidden="true">↳</span> <span id="broadcast-caption" aria-live="polite">Try the dial.</span></p>
+      </div>
+    </div>
+  </section>
+  <section class="library" id="episodes" aria-labelledby="episode-title">
+    <div class="episode-top">
+      <h2 id="episode-title">Pick your<br><em>bad decision.</em></h2>
+      <div class="filters" aria-label="Filter episodes">
+        <button type="button" data-filter="all" aria-pressed="true">All episodes</button>
+        <button type="button" data-filter="guests" aria-pressed="false">Unexpected Guests</button>
+        <button type="button" data-filter="reality" aria-pressed="false">Reality Glitches</button>
+        <button type="button" data-filter="deep" aria-pressed="false">Deep Time Drop-In</button>
+      </div>
+    </div>
+    <div class="episodes" id="episode-cards"></div>
+    <template id="episode-card">
+      <article class="episode">
+        <a target="_blank" rel="noopener">
+          <div class="thumbnail"><img alt="" loading="lazy"><span class="play" aria-hidden="true">▶︎</span></div>
+          <div class="episode-text"><p></p><h3></h3></div>
+        </a>
+      </article>
+    </template>
+    <noscript><p><a href="https://www.youtube.com/@Crispinregretsthis/videos">View all episodes on YouTube.</a></p></noscript>
+    <p id="filter-status" class="sr-only" aria-live="polite"></p>
+  </section>
+  <footer id="about">
+    <div class="footer-inner">
+      <div><p class="kicker">A NOTE FROM CRISPIN</p><h2>Subscribe. It’s free.<br><em>Unlike therapy.</em></h2></div>
+      <a class="primary" href="https://www.youtube.com/@Crispinregretsthis" target="_blank" rel="noopener"><span aria-hidden="true">▶︎</span> YouTube channel</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,28 @@
+// Add new episodes at the top. Use guests, reality, or deep for the series.
+// Example: ["https://youtu.be/YOUR_VIDEO_ID", "reality", "Your episode title"],
+// The existing entries have an optional fourth value for their saved thumbnail.
+window.crispinEpisodes = [
+  ["https://www.youtube.com/watch?v=UOq2mopsa-8", "guests", "I Hired Darth Vader as My Therapist (It Went Badly)", "assets/therapy.webp"],
+  ["https://www.youtube.com/watch?v=CktB6VqqeRQ", "reality", "What If Gravity DOUBLED every hour?", "assets/gravity.webp"],
+  ["https://www.youtube.com/watch?v=ZH-DcEKg1VM", "deep", "Can You Survive Every Prehistoric Ocean?", "assets/ocean.webp"],
+  ["https://www.youtube.com/watch?v=zQyqg8LXmM8", "guests", "Batman was My Landlord. Never again.", "assets/landlord.webp"],
+  ["https://www.youtube.com/watch?v=VL56WUzTkYE", "guests", "Sonic became my Roommate...", "assets/episodes/VL56WUzTkYE.webp"],
+  ["https://www.youtube.com/watch?v=b2BT2KzzTAc", "guests", "What if Goku was Your Personal Trainer?", "assets/episodes/b2BT2KzzTAc.webp"],
+  ["https://www.youtube.com/watch?v=vBuq7OIaScE", "reality", "What if You Were the ONLY One in Creative Mode?", "assets/episodes/vBuq7OIaScE.webp"],
+  ["https://www.youtube.com/watch?v=ff-oSMxXzx8", "reality", "Trapped in a 1999 video store 1 year", "assets/episodes/ff-oSMxXzx8.webp"],
+  ["https://www.youtube.com/watch?v=MdcjSG0SaP8", "reality", "$1 Every Second… But there's a catch", "assets/episodes/MdcjSG0SaP8.webp"],
+  ["https://www.youtube.com/watch?v=Vy9FU8HJN44", "deep", "Could YOU survive the Great Dying?(Permian Era)", "assets/episodes/Vy9FU8HJN44.webp"],
+  ["https://www.youtube.com/watch?v=ezThY127oE4", "reality", "What If You Got 1 IQ Point Every Time Someone Laughed at You?", "assets/episodes/ezThY127oE4.webp"],
+  ["https://www.youtube.com/watch?v=AzPAGK4Dhb4", "deep", "Could You Survive the Last Day of the Dinosaurs?", "assets/episodes/AzPAGK4Dhb4.webp"],
+  ["https://www.youtube.com/watch?v=xLCnIz34lx4", "reality", "Don’t talk to your crush. Get $10 million dollars", "assets/episodes/xLCnIz34lx4.webp"],
+  ["https://www.youtube.com/watch?v=Omr_RqKSOfE", "deep", "Could YOU survive 24 Hours When Bugs were GIANTS?", "assets/episodes/Omr_RqKSOfE.webp"],
+  ["https://www.youtube.com/watch?v=T98EpMOXeA0", "reality", "What If Every Door Had a Loading Screen? | Patch Notes", "assets/episodes/T98EpMOXeA0.webp"],
+  ["https://www.youtube.com/watch?v=S1sQomYOxhk", "reality", "What If You Got Paid $1 for Every Heartbeat… But Only When You're Scared?", "assets/episodes/S1sQomYOxhk.webp"],
+  ["https://www.youtube.com/watch?v=59WROtxkqGQ", "reality", "What if You had to sneeze EVERY time you Lied?", "assets/episodes/59WROtxkqGQ.webp"],
+  ["https://www.youtube.com/watch?v=B7f3tJe9Edo", "reality", "This Glowing Heart Showed Who Liked Me… Then Everything Went Wrong", "assets/episodes/B7f3tJe9Edo.webp"],
+  ["https://www.youtube.com/watch?v=3klrFUu8hoI", "reality", "What If You Could Read Minds But Never Turn It Off", "assets/episodes/3klrFUu8hoI.webp"],
+  ["https://www.youtube.com/watch?v=IXBTHHjNO2Q", "reality", "What would happen if Suddenly You’re Invisible?", "assets/episodes/IXBTHHjNO2Q.webp"],
+  ["https://www.youtube.com/watch?v=wPyMxHf8dxc", "reality", "What If You Had a 900 IQ?", "assets/episodes/wPyMxHf8dxc.webp"],
+  ["https://www.youtube.com/watch?v=s5DNwasHBCE", "reality", "What If You Suddenly COULDN’T Fart?", "assets/episodes/s5DNwasHBCE.webp"],
+  ["https://www.youtube.com/watch?v=ttsqlQ8JLz0", "reality", "What if You suddenly CAN’T DIE? (The Real Cost of Living Forever)", "assets/episodes/ttsqlQ8JLz0.webp"],
+];
